@@ -2,11 +2,16 @@
   "source": "WHOOP",
   "timezone": "America/Denver",
   "week_start": "2026-11-30",
-  "workouts": 0,
-  "training_seconds": 0,
-  "training_time": "0m",
-  "average_strain": null,
-  "peak_hr": null,
-  "activities": [],
-  "updated_at": "2026-11-30T08:18:18.336168Z"
+  "workouts": 1,
+  "training_seconds": 1139,
+  "training_time": "19m",
+  "average_strain": 4.2,
+  "peak_hr": 118,
+  "activities": [
+    {
+      "sport": "Hiking Rucking",
+      "count": 1
+    }
+  ],
+  "updated_at": "2026-12-06T13:27:58.784114Z"
 }
