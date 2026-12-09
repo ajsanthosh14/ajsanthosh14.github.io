@@ -2,16 +2,20 @@
   "source": "WHOOP",
   "timezone": "America/Denver",
   "week_start": "2026-12-07",
-  "workouts": 1,
-  "training_seconds": 959,
-  "training_time": "16m",
-  "average_strain": 4.7,
+  "workouts": 2,
+  "training_seconds": 2766,
+  "training_time": "46m",
+  "average_strain": 3.7,
   "peak_hr": 132,
   "activities": [
     {
       "sport": "Walking",
       "count": 1
+    },
+    {
+      "sport": "Weightlifting_Msk",
+      "count": 1
     }
   ],
-  "updated_at": "2026-12-08T18:21:01.346775Z"
+  "updated_at": "2026-12-09T20:54:10.709728Z"
 }
