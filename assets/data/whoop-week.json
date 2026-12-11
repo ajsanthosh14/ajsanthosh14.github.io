@@ -2,14 +2,18 @@
   "source": "WHOOP",
   "timezone": "America/Denver",
   "week_start": "2026-12-07",
-  "workouts": 2,
-  "training_seconds": 2766,
-  "training_time": "46m",
-  "average_strain": 3.7,
-  "peak_hr": 132,
+  "workouts": 4,
+  "training_seconds": 7384,
+  "training_time": "2h 3m",
+  "average_strain": 4.4,
+  "peak_hr": 154,
   "activities": [
     {
       "sport": "Walking",
+      "count": 2
+    },
+    {
+      "sport": "Hiking Rucking",
       "count": 1
     },
     {
@@ -17,5 +21,5 @@
       "count": 1
     }
   ],
-  "updated_at": "2026-12-09T20:54:10.709728Z"
+  "updated_at": "2026-12-11T23:26:16.654257Z"
 }
