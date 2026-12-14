@@ -1,25 +1,12 @@
 {
   "source": "WHOOP",
   "timezone": "America/Denver",
-  "week_start": "2026-12-07",
-  "workouts": 4,
-  "training_seconds": 7384,
-  "training_time": "2h 3m",
-  "average_strain": 4.4,
-  "peak_hr": 154,
-  "activities": [
-    {
-      "sport": "Walking",
-      "count": 2
-    },
-    {
-      "sport": "Hiking Rucking",
-      "count": 1
-    },
-    {
-      "sport": "Weightlifting_Msk",
-      "count": 1
-    }
-  ],
-  "updated_at": "2026-12-11T23:26:16.654257Z"
+  "week_start": "2026-12-14",
+  "workouts": 0,
+  "training_seconds": 0,
+  "training_time": "0m",
+  "average_strain": null,
+  "peak_hr": null,
+  "activities": [],
+  "updated_at": "2026-12-14T13:59:54.111541Z"
 }
