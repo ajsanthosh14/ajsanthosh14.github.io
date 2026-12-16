@@ -2,11 +2,16 @@
   "source": "WHOOP",
   "timezone": "America/Denver",
   "week_start": "2026-12-14",
-  "workouts": 0,
-  "training_seconds": 0,
-  "training_time": "0m",
-  "average_strain": null,
-  "peak_hr": null,
-  "activities": [],
-  "updated_at": "2026-12-14T13:59:54.111541Z"
+  "workouts": 1,
+  "training_seconds": 1823,
+  "training_time": "30m",
+  "average_strain": 11.7,
+  "peak_hr": 189,
+  "activities": [
+    {
+      "sport": "Running",
+      "count": 1
+    }
+  ],
+  "updated_at": "2026-12-16T05:55:53.123437Z"
 }
