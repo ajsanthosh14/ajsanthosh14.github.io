@@ -1,21 +1,12 @@
 {
   "source": "WHOOP",
   "timezone": "America/Denver",
-  "week_start": "2026-12-14",
-  "workouts": 2,
-  "training_seconds": 6809,
-  "training_time": "1h 53m",
-  "average_strain": 13.9,
-  "peak_hr": 189,
-  "activities": [
-    {
-      "sport": "Functional Fitness",
-      "count": 1
-    },
-    {
-      "sport": "Running",
-      "count": 1
-    }
-  ],
-  "updated_at": "2026-12-20T00:55:28.234494Z"
+  "week_start": "2026-12-21",
+  "workouts": 0,
+  "training_seconds": 0,
+  "training_time": "0m",
+  "average_strain": null,
+  "peak_hr": null,
+  "activities": [],
+  "updated_at": "2026-12-21T15:14:28.471228Z"
 }
