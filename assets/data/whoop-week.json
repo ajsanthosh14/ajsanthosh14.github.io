@@ -2,10 +2,10 @@
   "source": "WHOOP",
   "timezone": "America/Denver",
   "week_start": "2026-12-28",
-  "workouts": 4,
-  "training_seconds": 10236,
-  "training_time": "2h 51m",
-  "average_strain": 14.1,
+  "workouts": 5,
+  "training_seconds": 11255,
+  "training_time": "3h 8m",
+  "average_strain": 12.1,
   "peak_hr": 201,
   "activities": [
     {
@@ -13,9 +13,13 @@
       "count": 3
     },
     {
+      "sport": "Activity",
+      "count": 1
+    },
+    {
       "sport": "Weightlifting",
       "count": 1
     }
   ],
-  "updated_at": "2027-01-01T23:34:58.516962Z"
+  "updated_at": "2027-01-02T06:07:31.191022Z"
 }
